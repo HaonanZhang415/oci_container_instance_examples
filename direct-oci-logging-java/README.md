@@ -1,4 +1,4 @@
-# Option C - Direct OCI Logging (Java)
+# Option 3 - Direct OCI Logging (Java)
 
 This app sends logs directly to OCI Logging using OCI Java SDK (no sidecar).
 
